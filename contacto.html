@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reserva tu cita | Sonrisa Andina, clínica dental en Arequipa</title>
+  <meta name="description" content="Solicita tu cita dental en Arequipa: elige el servicio, la fecha y un horario libre. Dirección, horarios y WhatsApp de Sonrisa Andina.">
+  <meta name="keywords" content="reservar cita dentista Arequipa, horarios dentista, contacto clínica dental">
+  <meta name="author" content="Jose Trujillo">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0B5E8C">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:site_name" content="Sonrisa Andina">
+  <meta property="og:title" content="Reserva tu cita | Sonrisa Andina">
+  <meta property="og:description" content="Elige servicio, fecha y horario libre para tu cita dental en Arequipa.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/validacion.js" defer></script>
+  <script src="js/citas-logica.js" defer></script>
+  <script src="js/citas.js" defer></script>
+  <script src="js/formulario.js" defer></script>
+</head>
+<body>
+  <a class="salto-contenido" href="#contenido">Saltar al contenido</a>
+
+  <header class="encabezado">
+    <nav class="navbar navbar-expand-lg" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand marca" href="index.html"><img src="img/logo.svg" alt="" width="40" height="40"><span>Sonrisa Andina</span></a>
+        <button class="navbar-toggler" type="button" aria-controls="menu-principal" aria-expanded="false" aria-label="Abrir menú de navegación"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="menu-principal">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" href="catalogo.html">Servicios</a></li>
+            <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+            <li class="nav-item"><a class="nav-link" href="testimonios.html">Opiniones</a></li>
+            <li class="nav-item"><a class="nav-link" href="faq.html">Preguntas</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          </ul>
+          <button type="button" class="btn btn-outline-primary btn-sm boton-letra" id="btn-letra" aria-pressed="false">Letra grande</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="encabezado-pagina">
+      <div class="container">
+        <h1>Reserva tu cita</h1>
+        <p>Elige el servicio y la fecha: verás solo los horarios libres de ese día. Atendemos de lunes a sábado; los domingos no hay atención.</p>
+      </div>
+    </section>
+
+    <section class="seccion" aria-label="Formulario de cita e información de contacto">
+      <div class="container contacto-diseno">
+        <div class="formulario" id="cita">
+          <h2 class="seccion-titulo">Solicitud de cita</h2>
+          <p class="aviso mb-4">Esta es una demostración académica: usa datos ficticios. El formulario no envía información a ningún servidor.</p>
+
+          <form id="form-cita" action="#" method="post" novalidate>
+            <div class="campo">
+              <label class="form-label" for="nombre">Nombre del paciente</label>
+              <input class="form-control" type="text" id="nombre" name="nombre" required minlength="3" maxlength="60" pattern="[A-Za-zÁÉÍÓÚáéíóúÑñÜü' .\-]{3,60}" autocomplete="off" aria-describedby="error-nombre">
+              <p class="campo-error" id="error-nombre"></p>
+            </div>
+
+            <div class="campo">
+              <label class="form-label" for="edad">Edad</label>
+              <input class="form-control" type="number" id="edad" name="edad" required min="1" max="100" step="1" inputmode="numeric" aria-describedby="ayuda-edad error-edad">
+              <p class="campo-ayuda" id="ayuda-edad">Número entero de 1 a 100.</p>
+              <p class="campo-error" id="error-edad"></p>
+            </div>
+
+            <div class="campo">
+              <label class="form-label" for="celular">Celular</label>
+              <input class="form-control" type="tel" id="celular" name="celular" required inputmode="numeric" maxlength="9" pattern="9[0-9]{8}" autocomplete="off" aria-describedby="ayuda-celular error-celular">
+              <p class="campo-ayuda" id="ayuda-celular">9 dígitos y empieza con 9. Usa un número ficticio.</p>
+              <p class="campo-error" id="error-celular"></p>
+            </div>
+
+            <div class="campo">
+              <label class="form-label" for="servicio">Servicio de interés</label>
+              <select class="form-select" id="servicio" name="servicio" required aria-describedby="error-servicio">
+                <option value="">Elige un servicio</option>
+                <optgroup label="Prevención">
+                  <option value="consulta-diagnostico">Consulta y diagnóstico</option>
+                  <option value="limpieza-dental">Limpieza dental</option>
+                  <option value="fluor-ninos">Aplicación de flúor (niños)</option>
+                </optgroup>
+                <optgroup label="Estética">
+                  <option value="blanqueamiento">Blanqueamiento dental</option>
+                  <option value="carillas-resina">Carillas de resina</option>
+                  <option value="diseno-sonrisa">Diseño de sonrisa (evaluación)</option>
+                </optgroup>
+                <optgroup label="Ortodoncia">
+                  <option value="brackets-metalicos">Brackets metálicos (inicio)</option>
+                  <option value="control-mensual">Control mensual de ortodoncia</option>
+                  <option value="retenedores">Retenedores</option>
+                </optgroup>
+                <optgroup label="Rehabilitación">
+                  <option value="endodoncia">Endodoncia</option>
+                  <option value="corona-porcelana">Corona de porcelana</option>
+                  <option value="protesis-parcial">Prótesis removible parcial</option>
+                </optgroup>
+              </select>
+              <p class="campo-error" id="error-servicio"></p>
+            </div>
+
+            <div class="campo">
+              <label class="form-label" for="fecha">Fecha preferida</label>
+              <input class="form-control" type="date" id="fecha" name="fecha" required aria-describedby="ayuda-fecha error-fecha">
+              <p class="campo-ayuda" id="ayuda-fecha">Con al menos 1 día de anticipación. No hay atención los domingos.</p>
+              <p class="campo-error" id="error-fecha"></p>
+            </div>
+
+            <fieldset class="bloque-horarios" aria-describedby="mensaje-horarios">
+              <legend>Horarios disponibles</legend>
+              <p class="mensaje-horarios" id="mensaje-horarios" aria-live="polite">Elige un servicio y una fecha para ver los horarios libres.</p>
+              <div class="horarios" id="lista-horarios"></div>
+            </fieldset>
+            <p class="campo-ayuda" id="anuncio-cita" role="status" aria-live="polite"></p>
+
+            <div class="campo">
+              <label class="form-label" for="hora">Hora elegida</label>
+              <input class="form-control" type="text" id="hora" name="hora" readonly aria-describedby="ayuda-hora">
+              <p class="campo-ayuda" id="ayuda-hora">Se completa sola cuando eliges un horario libre.</p>
+            </div>
+
+            <div class="campo">
+              <label class="form-label" for="turno">Horario preferido</label>
+              <select class="form-select" id="turno" name="turno" required aria-describedby="error-turno">
+                <option value="">Elige un turno</option>
+                <option value="manana">Mañana</option>
+                <option value="tarde">Tarde</option>
+              </select>
+              <p class="campo-error" id="error-turno"></p>
+            </div>
+
+            <div class="campo">
+              <label class="form-label" for="comentarios">Comentarios (opcional)</label>
+              <textarea class="form-control" id="comentarios" name="comentarios" rows="4" maxlength="300" aria-describedby="ayuda-comentarios error-comentarios"></textarea>
+              <p class="campo-ayuda" id="ayuda-comentarios">Máximo 300 caracteres. No escribas datos reales de salud ni personales.</p>
+              <p class="campo-error" id="error-comentarios"></p>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg">Solicitar cita</button>
+            <div class="estado-form" id="estado-form" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <aside class="info-contacto" aria-labelledby="titulo-info">
+          <div class="card">
+            <div class="card-body">
+              <h2 id="titulo-info" class="card-title">Datos de contacto</h2>
+              <p><strong>Dirección:</strong><br>Calle Ejemplo 123, Cercado de Arequipa. Referencia: a pocas cuadras de la Plaza de Armas.</p>
+              <h3>Horario de atención</h3>
+              <table class="tabla-simple">
+                <caption class="visually-hidden">Horario de atención</caption>
+                <tbody>
+                  <tr><th scope="row">Lunes a viernes</th><td>8:00–12:00 y 15:00–19:00</td></tr>
+                  <tr><th scope="row">Sábados</th><td>8:00–13:00</td></tr>
+                  <tr><th scope="row">Domingos</th><td>Sin atención</td></tr>
+                </tbody>
+              </table>
+              <p class="mt-3"><a class="btn btn-secundario" href="https://wa.me/51970919927" target="_blank" rel="noopener noreferrer">Escribir por WhatsApp<span class="visually-hidden"> </span></a></p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="container">
+      <div class="pie-columnas">
+        <div>
+          <h2>Sonrisa Andina</h2>
+          <p>Cuidamos tu sonrisa con calidez arequipeña.</p>
+        </div>
+        <div>
+          <h2>Horario</h2>
+          <ul>
+            <li>Lunes a viernes: 8:00–12:00 y 15:00–19:00</li>
+            <li>Sábados: 8:00–13:00</li>
+            <li>Domingos: sin atención</li>
+          </ul>
+        </div>
+        <div>
+          <h2>Contacto</h2>
+          <ul>
+            <li>Calle Ejemplo 123, Cercado de Arequipa </li>
+            <li><a href="https://wa.me/51970919927" target="_blank" rel="noopener noreferrer">WhatsApp <span class="visually-hidden"> </span></a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Enlaces</h2>
+          <ul>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="catalogo.html">Servicios</a></li>
+            <li><a href="faq.html">Preguntas frecuentes</a></li>
+            <li><a href="galeria.html#creditos">Créditos de imágenes</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="pie-legal">© <span id="anio">2026</span> Sonrisa Andina · Empresa ficticia con fines académicos · Desarrollo Web I, IESTP «María Rosario Araoz Pinto» · Proyecto de Jose Trujillo</p>
+    </div>
+  </footer>
+</body>
+</html>
