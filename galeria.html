@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galería de la clínica | Sonrisa Andina</title>
+  <meta name="description" content="Galería de ilustraciones de Sonrisa Andina: recepción, sala de atención, radiografía digital, esterilización, odontopediatría y más.">
+  <meta name="keywords" content="clínica dental Arequipa, galería, instalaciones, odontopediatría">
+  <meta name="author" content="Jose Trujillo">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0B5E8C">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:site_name" content="Sonrisa Andina">
+  <meta property="og:title" content="Galería | Sonrisa Andina">
+  <meta property="og:description" content="Conoce los espacios y el equipo de Sonrisa Andina a través de ilustraciones.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/componentes.js" defer></script>
+</head>
+<body>
+  <a class="salto-contenido" href="#contenido">Saltar al contenido</a>
+
+  <header class="encabezado">
+    <nav class="navbar navbar-expand-lg" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand marca" href="index.html"><img src="img/logo.svg" alt="" width="40" height="40"><span>Sonrisa Andina</span></a>
+        <button class="navbar-toggler" type="button" aria-controls="menu-principal" aria-expanded="false" aria-label="Abrir menú de navegación"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="menu-principal">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" href="catalogo.html">Servicios</a></li>
+            <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+            <li class="nav-item"><a class="nav-link" href="testimonios.html">Opiniones</a></li>
+            <li class="nav-item"><a class="nav-link" href="faq.html">Preguntas</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          </ul>
+          <button type="button" class="btn btn-outline-primary btn-sm boton-letra" id="btn-letra" aria-pressed="false">Letra grande</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="encabezado-pagina">
+      <div class="container">
+        <h1>Galería</h1>
+        <p>Toca o pulsa Enter sobre una imagen para verla ampliada. Dentro de la imagen puedes usar las flechas del teclado y Esc para cerrar. Todas son ilustraciones de referencia, sin personas reales.</p>
+      </div>
+    </section>
+
+    <section class="seccion" aria-label="Imágenes de la clínica">
+      <div class="container">
+        <ul class="galeria">
+          <li><button type="button" class="galeria-item"><span class="visually-hidden">Ampliar: </span><img src="img/galeria-1-recepcion.svg" width="800" height="600" loading="lazy" alt="Ilustración de referencia: recepción de la clínica con mostrador y reloj"></button></li>
+          <li><button type="button" class="galeria-item"><span class="visually-hidden">Ampliar: </span><img src="img/galeria-2-sala-atencion.svg" width="800" height="600" loading="lazy" alt="Ilustración de referencia: sala de atención con sillón dental y lámpara"></button></li>
+          <li><button type="button" class="galeria-item"><span class="visually-hidden">Ampliar: </span><img src="img/galeria-3-radiografia-digital.svg" width="800" height="600" loading="lazy" alt="Ilustración de referencia: pantalla de radiografía digital con una hilera de dientes"></button></li>
+          <li><button type="button" class="galeria-item"><span class="visually-hidden">Ampliar: </span><img src="img/galeria-4-esterilizacion.svg" width="800" height="600" loading="lazy" alt="Ilustración de referencia: equipo de esterilización con instrumental"></button></li>
+          <li><button type="button" class="galeria-item"><span class="visually-hidden">Ampliar: </span><img src="img/galeria-5-plan-tratamiento.svg" width="800" height="600" loading="lazy" alt="Ilustración de referencia: plan de tratamiento en una hoja con pasos marcados"></button></li>
+          <li><button type="button" class="galeria-item"><span class="visually-hidden">Ampliar: </span><img src="img/galeria-6-odontopediatria.svg" width="800" height="600" loading="lazy" alt="Ilustración de referencia: odontopediatría, un diente sonriente con estrellas"></button></li>
+          <li><button type="button" class="galeria-item"><span class="visually-hidden">Ampliar: </span><img src="img/galeria-7-equipo.svg" width="800" height="600" loading="lazy" alt="Ilustración de referencia: equipo de tres especialistas con bata blanca"></button></li>
+          <li><button type="button" class="galeria-item"><span class="visually-hidden">Ampliar: </span><img src="img/galeria-8-higiene-dental.svg" width="800" height="600" loading="lazy" alt="Ilustración de referencia: higiene dental con cepillo, pasta y un diente limpio"></button></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="seccion seccion-alt" id="creditos" aria-labelledby="titulo-creditos">
+      <div class="container">
+        <h2 id="titulo-creditos" class="seccion-titulo">Créditos de las imágenes</h2>
+        <p class="lead-texto">Todas las imágenes del sitio son ilustraciones vectoriales (SVG) originales creadas para este trabajo académico. No muestran personas reales, marcas ni personajes protegidos, y se rotulan como «ilustración de referencia».</p>
+        <p class="lead-texto">Referencia en formato APA 7.ª edición:</p>
+        <p class="aviso">Trujillo, J. (2026). <em>Ilustraciones de Sonrisa Andina</em> [Ilustraciones vectoriales]. Proyecto final de Desarrollo Web I, IESTP «María Rosario Araoz Pinto».</p>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="lightbox" class="lightbox" aria-label="Imagen ampliada">
+    <div class="lb-marco">
+      <button type="button" id="lb-cerrar" class="btn btn-outline-primary lb-cerrar">Cerrar</button>
+      <img id="lb-img" alt="" width="800" height="600">
+      <div class="lb-pie">
+        <p id="lb-texto" aria-live="polite"></p>
+        <div class="lb-controles">
+          <button type="button" id="lb-anterior" class="btn btn-primary">Anterior</button>
+          <button type="button" id="lb-siguiente" class="btn btn-primary">Siguiente</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="pie">
+    <div class="container">
+      <div class="pie-columnas">
+        <div>
+          <h2>Sonrisa Andina</h2>
+          <p>Cuidamos tu sonrisa con calidez arequipeña.</p>
+        </div>
+        <div>
+          <h2>Horario</h2>
+          <ul>
+            <li>Lunes a viernes: 8:00–12:00 y 15:00–19:00</li>
+            <li>Sábados: 8:00–13:00</li>
+            <li>Domingos: sin atención</li>
+          </ul>
+        </div>
+        <div>
+          <h2>Contacto</h2>
+          <ul>
+            <li>Calle Ejemplo 123, Cercado de Arequipa (dirección ficticia)</li>
+            <li><a href="https://wa.me/51900000000" target="_blank" rel="noopener noreferrer">WhatsApp (número de ejemplo)<span class="visually-hidden"> (se abre en otra pestaña)</span></a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Enlaces</h2>
+          <ul>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="catalogo.html">Servicios</a></li>
+            <li><a href="faq.html">Preguntas frecuentes</a></li>
+            <li><a href="galeria.html#creditos">Créditos de imágenes</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="pie-legal">© <span id="anio">2026</span> Sonrisa Andina · Empresa ficticia con fines académicos · Desarrollo Web I, IESTP «María Rosario Araoz Pinto» · Proyecto de Jose Trujillo</p>
+    </div>
+  </footer>
+</body>
+</html>
