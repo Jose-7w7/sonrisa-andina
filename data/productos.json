@@ -1,0 +1,114 @@
+{
+  "empresa": "Sonrisa Andina (empresa ficticia con fines académicos)",
+  "moneda": "S/",
+  "servicios": [
+    {
+      "id": "consulta-diagnostico",
+      "nombre": "Consulta y diagnóstico",
+      "categoria": "Prevención",
+      "precioDesde": 40,
+      "unidad": "",
+      "icono": "img/cat-prevencion.svg",
+      "descripcion": "Revisión de tus dientes y encías con una explicación clara de lo que encontramos y del plan recomendado."
+    },
+    {
+      "id": "limpieza-dental",
+      "nombre": "Limpieza dental",
+      "categoria": "Prevención",
+      "precioDesde": 90,
+      "unidad": "",
+      "icono": "img/cat-prevencion.svg",
+      "descripcion": "Eliminación de sarro y placa para mantener limpios dientes y encías. Tu especialista indicará cada cuánto repetirla."
+    },
+    {
+      "id": "fluor-ninos",
+      "nombre": "Aplicación de flúor (niños)",
+      "categoria": "Prevención",
+      "precioDesde": 50,
+      "unidad": "",
+      "icono": "img/cat-prevencion.svg",
+      "descripcion": "Aplicación de flúor sobre los dientes de los niños como parte del cuidado preventivo, según la evaluación."
+    },
+    {
+      "id": "blanqueamiento",
+      "nombre": "Blanqueamiento dental",
+      "categoria": "Estética",
+      "precioDesde": 450,
+      "unidad": "",
+      "icono": "img/cat-estetica.svg",
+      "descripcion": "Tratamiento para aclarar el tono de los dientes, previa evaluación. El resultado varía según cada persona."
+    },
+    {
+      "id": "carillas-resina",
+      "nombre": "Carillas de resina",
+      "categoria": "Estética",
+      "precioDesde": 220,
+      "unidad": "por pieza",
+      "icono": "img/cat-estetica.svg",
+      "descripcion": "Capa de resina que mejora la forma o el color de un diente. El precio es por cada pieza tratada."
+    },
+    {
+      "id": "diseno-sonrisa",
+      "nombre": "Diseño de sonrisa (evaluación)",
+      "categoria": "Estética",
+      "precioDesde": 120,
+      "unidad": "",
+      "icono": "img/cat-estetica.svg",
+      "descripcion": "Evaluación para planificar cambios en la forma, el color y la armonía de tu sonrisa."
+    },
+    {
+      "id": "brackets-metalicos",
+      "nombre": "Brackets metálicos (inicio)",
+      "categoria": "Ortodoncia",
+      "precioDesde": 900,
+      "unidad": "",
+      "icono": "img/cat-ortodoncia.svg",
+      "descripcion": "Colocación de brackets metálicos para alinear los dientes. Es el inicio del tratamiento de ortodoncia."
+    },
+    {
+      "id": "control-mensual",
+      "nombre": "Control mensual de ortodoncia",
+      "categoria": "Ortodoncia",
+      "precioDesde": 90,
+      "unidad": "",
+      "icono": "img/cat-ortodoncia.svg",
+      "descripcion": "Visita periódica para revisar el avance del tratamiento y ajustar los brackets."
+    },
+    {
+      "id": "retenedores",
+      "nombre": "Retenedores",
+      "categoria": "Ortodoncia",
+      "precioDesde": 250,
+      "unidad": "",
+      "icono": "img/cat-ortodoncia.svg",
+      "descripcion": "Piezas que ayudan a mantener la posición de los dientes cuando termina la ortodoncia."
+    },
+    {
+      "id": "endodoncia",
+      "nombre": "Endodoncia",
+      "categoria": "Rehabilitación",
+      "precioDesde": 350,
+      "unidad": "por pieza",
+      "icono": "img/cat-rehabilitacion.svg",
+      "descripcion": "Tratamiento del interior del diente (conducto) cuando el nervio está dañado o infectado. Precio por pieza."
+    },
+    {
+      "id": "corona-porcelana",
+      "nombre": "Corona de porcelana",
+      "categoria": "Rehabilitación",
+      "precioDesde": 600,
+      "unidad": "",
+      "icono": "img/cat-rehabilitacion.svg",
+      "descripcion": "Cubierta de porcelana que protege y devuelve la forma a un diente debilitado o ya tratado."
+    },
+    {
+      "id": "protesis-parcial",
+      "nombre": "Prótesis removible parcial",
+      "categoria": "Rehabilitación",
+      "precioDesde": 700,
+      "unidad": "",
+      "icono": "img/cat-rehabilitacion.svg",
+      "descripcion": "Aparato removible que reemplaza algunos dientes faltantes y se puede retirar para limpiarlo."
+    }
+  ]
+}
