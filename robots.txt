@@ -1,6 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /pruebas/
 
-# Reemplaza la URL por la dirección pública real de tu sitio
-Sitemap: https://Jose-7w7.github.io/sonrisa-andina/sitemap.xml
+Sitemap: https://jose-trujillo1724.github.io/sonrisa-andina/sitemap.xml
